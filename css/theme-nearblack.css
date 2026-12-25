@@ -5008,26 +5008,6 @@ footer.bg-dark a {
 .bg-light .social-list a {
   color: #222;
 }
-.back-to-top {
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  transform: translateX(-50%);
-  -webkit-transform: translateX(-50%);
-}
-.back-to-top:hover {
-  opacity: 1;
-}
-.bg-dark .back-to-top {
-  border-color: #fff;
-}
-.bg-dark .back-to-top:active,
-.bg-dark .back-to-top:focus {
-  color: #fff;
-}
-.bg-dark .back-to-top:hover {
-  background: none;
-}
 /*!---------- 36. SPACING ----------*/
 .mr0 {
   margin-right: 0;
